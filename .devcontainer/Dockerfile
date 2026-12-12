@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/go:1.24
+FROM mcr.microsoft.com/devcontainers/go:1.26
 
 # Install xcaddy to test directly with caddy
 RUN go install github.com/caddyserver/xcaddy/cmd/xcaddy@latest
